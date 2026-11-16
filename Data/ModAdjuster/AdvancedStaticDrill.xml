@@ -1,12 +1,11 @@
 <?xml version="1.0" ?>
 <Definitions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<CubeBlocks>
-		<Definition xsi:type="MyObjectBuilder_ShipDrillDefinition">
+		<Definition xsi:type="MyObjectBuilder_ConveyorSorterDefinition">
     	<Id>
-				<TypeId>Drill</TypeId>
+				<TypeId>ConveyorSorter</TypeId>
 				<SubtypeId>AdvancedStaticDrill</SubtypeId>
 			</Id>
-			<DisplayName>Advanced Static Drill</DisplayName>
       <Components>
         <Component Subtype="InteriorPlate" Count="1000" />
         <Component Subtype="Construction" Count="500" />

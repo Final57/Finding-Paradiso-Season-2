@@ -740,23 +740,28 @@
   <BlockGroup>
     <Name>Static Drills</Name>
     <BlockTypes>
-      <TypeId>Drill</TypeId>
+      <TypeId>ConveyorSorter</TypeId>
       <SubtypeId>StaticDrill</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
-      <TypeId>Drill</TypeId>
+      <TypeId>ConveyorSorter</TypeId>
       <SubtypeId>AdvancedStaticDrill</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
-      <TypeId>Drill</TypeId>
+      <TypeId>ConveyorSorter</TypeId>
       <SubtypeId>BasicStaticDrill</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
-      <TypeId>Drill</TypeId>
+      <TypeId>ConveyorSorter</TypeId>
       <SubtypeId>StoneStaticDrill</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>ConveyorSorter</TypeId>
+      <SubtypeId>SmallStaticDrill</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
   </BlockGroup>
@@ -765,7 +770,12 @@
     <Name>Medical</Name>
     <BlockTypes>
       <TypeId>MedicalRoom</TypeId>
-      <SubtypeId>MedicalRoom</SubtypeId>
+      <SubtypeId>LargeMedicalRoom</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+      <BlockTypes>
+      <TypeId>MedicalRoom</TypeId>
+      <SubtypeId>LargeMedicalRoomReskin</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
   </BlockGroup>

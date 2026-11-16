@@ -3,11 +3,10 @@
 	<CubeBlocks>
 		<Definition xsi:type="MyObjectBuilder_ShipDrillDefinition">
 			<Id>
-				<TypeId>Drill</TypeId>
+				<TypeId>ConveyorSorter</TypeId>
 				<SubtypeId>BasicStaticDrill</SubtypeId>
 			</Id>
 			<DisplayName>Basic Static Drill</DisplayName>
-			<Icon>Textures\BasicStaticDrill.dds</Icon>
       <Components>
         <Component Subtype="SteelPlate" Count="500" />
         <Component Subtype="Construction" Count="300" />
@@ -15,7 +14,7 @@
         <Component Subtype="LargeTube" Count="50" />
         <Component Subtype="Motor" Count="25" />
         <Component Subtype="Computer" Count="200" />
-	    	<Component Subtype="AdvancedComputer" Count="10" />
+	    <Component Subtype="AdvancedComputer" Count="10" />
         <Component Subtype="SteelPlate" Count="500" />
       </Components>
       <CriticalComponent Subtype="AdvancedComputer" Index="0" />      

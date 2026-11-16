@@ -3,6 +3,7 @@ VoxelMaterials_Satreus.xml
 StoneStaticDrill.xml
 StaticDrill.xml
 BasicStaticDrill.xml
+SmallStaticDrill.xml
 AdvancedStaticDrill.xml
 Aryx_AWE_Blueprints.xml
 Aryx_AWE_CubeBlocks.xml
