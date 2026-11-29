@@ -107,7 +107,7 @@
   <BlockLimits>
     <Name>Cargo Containers</Name>
     <BlockGroups>Cargo</BlockGroups>
-    <MaxCount>12</MaxCount>
+    <MaxCount>24</MaxCount>
     <TurnedOffByNoFlyZone>true</TurnedOffByNoFlyZone>
     <PunishmentType>Delete</PunishmentType>
   </BlockLimits>

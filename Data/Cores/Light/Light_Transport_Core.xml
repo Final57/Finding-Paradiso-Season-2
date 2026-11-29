@@ -101,7 +101,7 @@
     <BlockGroups>Cargo</BlockGroups>
     <BlockGroups>Survival Kit</BlockGroups>
     <BlockGroups>Radar</BlockGroups>
-    <MaxCount>10</MaxCount>
+    <MaxCount>12</MaxCount>
     <TurnedOffByNoFlyZone>true</TurnedOffByNoFlyZone>
     <PunishmentType>Delete</PunishmentType>
   </BlockLimits>

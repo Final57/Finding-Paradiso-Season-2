@@ -406,6 +406,11 @@
     </BlockTypes>
     <BlockTypes>
       <TypeId>ShipConnector</TypeId>
+      <SubtypeId>LargeBlockStructuralPlatformConnector</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>ShipConnector</TypeId>
       <SubtypeId>SmallBlockInsetConnectorMedium</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
@@ -607,6 +612,21 @@
     </BlockTypes>
     <BlockTypes>
       <TypeId>CargoContainer</TypeId>
+      <SubtypeId>LargeBlockBulkContainerA</SubtypeId>
+      <CountWeight>6</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>CargoContainer</TypeId>
+      <SubtypeId>LargeBlockBulkContainerB</SubtypeId>
+      <CountWeight>6</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>CargoContainer</TypeId>
+      <SubtypeId>LargeBlockBulkContainerC</SubtypeId>
+      <CountWeight>6</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>CargoContainer</TypeId>
       <SubtypeId>LargeBlockLargeIndustrialContainer</SubtypeId>
       <CountWeight>3</CountWeight>
     </BlockTypes>
@@ -643,17 +663,17 @@
     <BlockTypes>
       <TypeId>CargoContainer</TypeId>
       <SubtypeId>Industrial Storage</SubtypeId>
-      <CountWeight>8</CountWeight>
+      <CountWeight>12</CountWeight>
     </BlockTypes>
     <BlockTypes>
       <TypeId>CargoContainer</TypeId>
       <SubtypeId>Industrial Storage SG</SubtypeId>
-      <CountWeight>10</CountWeight>
+      <CountWeight>12</CountWeight>
     </BlockTypes>
     <BlockTypes>
       <TypeId>CargoContainer</TypeId>
       <SubtypeId>Stone Storage SG</SubtypeId>
-      <CountWeight>10</CountWeight>
+      <CountWeight>12</CountWeight>
     </BlockTypes>
     <BlockTypes>
       <TypeId>CargoContainer</TypeId>
@@ -1064,6 +1084,11 @@
       <SubtypeId>LargeCalibreTurret</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
+    <BlockTypes>
+      <TypeId>LargeMissileTurret</TypeId>
+      <SubtypeId>LargeCalibreTurretType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
   </BlockGroup>
   <BlockGroup>
     <Name>Artillery - Fixed</Name>
@@ -1098,8 +1123,18 @@
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
+      <TypeId>LargeMissileLauncherReload</TypeId>
+      <SubtypeId>SmallBlockMediumCalibreGunType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
       <TypeId>SmallMissileLauncher</TypeId>
       <SubtypeId>LargeBlockLargeCalibreGun</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>SmallMissileLauncher</TypeId>
+      <SubtypeId>LargeBlockLargeCalibreGunType2</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
   </BlockGroup>
@@ -1182,6 +1217,11 @@
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
+      <TypeId>SmallGatlingGun</TypeId>
+      <SubtypeId>SmallBlockAutocannonType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
       <TypeId>LargeMissileTurret</TypeId>
       <SubtypeId>ARYXWarriorGatling</SubtypeId>
       <CountWeight>1</CountWeight>
@@ -1239,6 +1279,11 @@
       <SubtypeId>AutoCannonTurret</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
+    <BlockTypes>
+      <TypeId>LargeMissileTurret</TypeId>
+      <SubtypeId>AutoCannonTurretType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
     <BlockTypes>      
       <TypeId>LargeMissileTurret</TypeId>
       <SubtypeId>SmallBlockMediumCalibreTurret</SubtypeId>
@@ -1247,6 +1292,11 @@
     <BlockTypes>      
       <TypeId>LargeMissileTurret</TypeId>
       <SubtypeId>LargeBlockMediumCalibreTurret</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>      
+      <TypeId>LargeMissileTurret</TypeId>
+      <SubtypeId>LargeBlockMediumCalibreTurretType2</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
@@ -1385,6 +1435,16 @@
     <BlockTypes>
       <TypeId>ConveyorSorter</TypeId>
       <SubtypeId>ARYXHeavyMissileSalvoLauncher</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>SmallMissileLauncher</TypeId>
+      <SubtypeId>SmallBlockTorpedoLauncher</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>SmallMissileLauncher</TypeId>
+      <SubtypeId>LargeBlockTorpedoLauncher</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
   </BlockGroup>
@@ -1590,6 +1650,16 @@
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
+      <TypeId>SmallMissileLauncher</TypeId>
+      <SubtypeId>LargeInsetFlareLauncher</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>SmallMissileLauncher</TypeId>
+      <SubtypeId>SmallInsetFlareLauncher</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
       <TypeId>ConveyorSorter</TypeId>
       <SubtypeId>ARYX_SmallFlareLauncher</SubtypeId>
       <CountWeight>1</CountWeight>
@@ -1622,7 +1692,17 @@
     </BlockTypes>
     <BlockTypes>
       <TypeId>Warhead</TypeId>
+      <SubtypeId>LargeWarheadType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>Warhead</TypeId>
       <SubtypeId>SmallWarhead</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>Warhead</TypeId>
+      <SubtypeId>SmallWarheadType2</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
   </BlockGroup>
@@ -1656,6 +1736,11 @@
       <SubtypeId>SmallBlockAutocannon</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
+    <BlockTypes>
+      <TypeId>SmallGatlingGun</TypeId>
+      <SubtypeId>SmallBlockAutocannonType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
   <!--Vanilla Missile Launchers-->
     <BlockTypes>
       <TypeId>SmallMissileLauncher</TypeId>
@@ -1677,6 +1762,16 @@
       <SubtypeId>SmallRocketLauncherReload</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
+    <BlockTypes>
+      <TypeId>SmallMissileLauncher</TypeId>
+      <SubtypeId>SmallBlockTorpedoLauncher</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>SmallMissileLauncher</TypeId>
+      <SubtypeId>LargeBlockTorpedoLauncher</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
   <!--Vanilla Fixed Artillery-->
     <BlockTypes>
       <TypeId>LargeMissileLauncherReload</TypeId>
@@ -1684,8 +1779,18 @@
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
+      <TypeId>LargeMissileLauncherReload</TypeId>
+      <SubtypeId>SmallBlockMediumCalibreGunType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
       <TypeId>SmallMissileLauncher</TypeId>
       <SubtypeId>LargeBlockLargeCalibreGun</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>SmallMissileLauncher</TypeId>
+      <SubtypeId>LargeBlockLargeCalibreGunType2</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
   <!--Vanilla Railguns-->
@@ -1726,6 +1831,11 @@
       <CountWeight>1</CountWeight>
     </BlockTypes>
     <BlockTypes>
+      <TypeId>LargeMissileTurret</TypeId>
+      <SubtypeId>AutoCannonTurretType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
       <TypeId>InteriorTurret</TypeId>
       <SubtypeId>LargeInteriorTurret</SubtypeId>
       <CountWeight>1</CountWeight>
@@ -1741,10 +1851,20 @@
       <SubtypeId>LargeBlockMediumCalibreTurret</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
+    <BlockTypes>      
+      <TypeId>LargeMissileTurret</TypeId>
+      <SubtypeId>LargeBlockMediumCalibreTurretType2</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
   <!--Vanilla Artillery Turrets-->
     <BlockTypes>
       <TypeId>LargeMissileTurret</TypeId>
       <SubtypeId>LargeCalibreTurret</SubtypeId>
+      <CountWeight>1</CountWeight>
+    </BlockTypes>
+    <BlockTypes>
+      <TypeId>LargeMissileTurret</TypeId>
+      <SubtypeId>LargeCalibreTurretType2</SubtypeId>
       <CountWeight>1</CountWeight>
     </BlockTypes>
   <!--Vanilla Missile Turrets-->

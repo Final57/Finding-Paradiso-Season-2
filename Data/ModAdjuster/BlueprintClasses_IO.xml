@@ -25,7 +25,6 @@
     <Entry Class="AssemblingBenchComponents" BlueprintSubtypeId="Electromagnet" />
     <Entry Class="AssemblingBenchComponents" BlueprintSubtypeId="HeatingElement" />
     <Entry Class="AssemblingBenchComponents" BlueprintSubtypeId="POMotorComponent" />
-    <Entry Class="AssemblingBenchComponents" BlueprintSubtypeId="AcidPowerCell" />
     <Entry Class="AssemblingBenchComponents" BlueprintSubtypeId="AlkalinePowerCell" />
     <Entry Class="AssemblingBenchComponents" BlueprintSubtypeId="Lightbulb" />
     <Entry Class="AssemblingBenchComponents" BlueprintSubtypeId="PORadioCommunicationComponent" />
@@ -91,6 +90,13 @@
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="PONATO_25x184mmMagazine" />
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="DUNATO_25x184mmMagazine" />
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="POMissile200mm" />
+    <Entry Class="MunitionsFactory" BlueprintSubtypeId="POHEMissile200mm" />
+    <Entry Class="MunitionsFactory" BlueprintSubtypeId="POMissile200mmHoming" />
+    <Entry Class="MunitionsFactory" BlueprintSubtypeId="POHEMissile200mmHoming" />
+    <Entry Class="MunitionsFactory" BlueprintSubtypeId="POTorpedo" />
+    <Entry Class="MunitionsFactory" BlueprintSubtypeId="POTorpedo_Seeking" />
+    <Entry Class="MunitionsFactory" BlueprintSubtypeId="POTorpedo_Heavy" />
+    <Entry Class="MunitionsFactory" BlueprintSubtypeId="POTorpedo_Piercing" />
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="Gunpowder" />
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="POFullAutoPistolMagazine" />
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="POElitePistolMagazine" />
@@ -142,6 +148,13 @@
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="AWEHyperionTorpedoBP" />
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="40mmATLASBP" />
     <Entry Class="MunitionsFactory" BlueprintSubtypeId="25mmCODEXBP" />
+    <Entry Class="MunitionsFactory2" BlueprintSubtypeId="POSemiAutoPistolMagazine" />
+    <Entry Class="MunitionsFactory2" BlueprintSubtypeId="POAutomaticRifleGun_Mag_20rd" />
+    <Entry Class="MunitionsFactory2" BlueprintSubtypeId="POPreciseAutomaticRifleGun_Mag_5rd" />
+    <Entry Class="MunitionsFactory2" BlueprintSubtypeId="PORapidFireAutomaticRifleGun_Mag_50rd" />
+    <Entry Class="MunitionsFactory2" BlueprintSubtypeId="POFullAutoPistolMagazine" />
+    <Entry Class="MunitionsFactory2" BlueprintSubtypeId="POUltimateAutomaticRifleGun_Mag_30rd" />
+    <Entry Class="MunitionsFactory2" BlueprintSubtypeId="POElitePistolMagazine" />
 	
 	<!-- Disposal -->
 
@@ -402,7 +415,12 @@
 	
     <Entry Class="Bottles" BlueprintSubtypeId="POOxygenBottle" />
     <Entry Class="Bottles" BlueprintSubtypeId="POHydrogenBottle" />
-	
+    <Entry Class="T2Tools" BlueprintSubtypeId="POWelder2" />
+    <Entry Class="T2Tools" BlueprintSubtypeId="POAngleGrinder2" />
+    <Entry Class="T2Tools" BlueprintSubtypeId="POHandDrill2" />
+    <Entry Class="T2Tools" BlueprintSubtypeId="Position0000_FlareGun" />
+    <Entry Class="T2Tools" BlueprintSubtypeId="POPreciseAutomaticRifle" />
+    <Entry Class="T2Tools" BlueprintSubtypeId="POAutomaticRifle" />
     <Entry Class="T2Tools" BlueprintSubtypeId="POAutomaticRifle" />
     <Entry Class="T2Tools" BlueprintSubtypeId="PORapidFireAutomaticRifle" />
     <Entry Class="T2Tools" BlueprintSubtypeId="POPreciseAutomaticRifle" />
@@ -419,10 +437,39 @@
     <Entry Class="T3Tools" BlueprintSubtypeId="POUltimateAutomaticRifle" />
     <Entry Class="T3Tools" BlueprintSubtypeId="POAdvancedHandHeldLauncher" />
     <Entry Class="T3Tools" BlueprintSubtypeId="POEliteAutoPistol" />
+    <Entry Class="T3Tools" BlueprintSubtypeId="PORapidFireAutomaticRifle" />
+    <Entry Class="T3Tools" BlueprintSubtypeId="POFullAutoPistol" />
+    <Entry Class="T3Tools" BlueprintSubtypeId="POBasicHandHeldLauncher" />
 	
     <Entry Class="T4Tools" BlueprintSubtypeId="POWelder4" />
     <Entry Class="T4Tools" BlueprintSubtypeId="POAngleGrinder4" />
     <Entry Class="T4Tools" BlueprintSubtypeId="POHandDrill4" />
+    <Entry Class="T4Tools" BlueprintSubtypeId="POUltimateAutomaticRifle" />
+    <Entry Class="T4Tools" BlueprintSubtypeId="POEliteAutoPistol" />
+    <Entry Class="T4Tools" BlueprintSubtypeId="POAdvancedHandHeldLauncher" />
+
+  	<!-- Assembler Ammo -->
+
+    <Entry Class="T1Ammo" BlueprintSubtypeId="POSemiAutoPistolMagazine" />
+
+    <Entry Class="T2Ammo" BlueprintSubtypeId="POPreciseAutomaticRifleGun_Mag_5rd" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="POAutomaticRifleGun_Mag_20rd" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="Position0000_FlareGunMagazine" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="Position0060_FireworksBoxBlue" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="Position0061_FireworksBoxGreen" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="Position0062_FireworksBoxRed" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="Position0063_FireworksBoxYellow" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="Position0064_FireworksBoxPink" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="Position0065_FireworksBoxRainbow" />
+    <Entry Class="T2Ammo" BlueprintSubtypeId="Position0071_FlareBox" />
+
+    <Entry Class="T3Ammo" BlueprintSubtypeId="PORapidFireAutomaticRifleGun_Mag_50rd" />
+    <Entry Class="T3Ammo" BlueprintSubtypeId="POFullAutoPistolMagazine" />
+    <Entry Class="T3Ammo" BlueprintSubtypeId="POPreciseAutomaticRifleGun_Mag_5rd" />
+    <Entry Class="T3Ammo" BlueprintSubtypeId="POAutomaticRifleGun_Mag_20rd" />
+
+    <Entry Class="T4Ammo" BlueprintSubtypeId="POUltimateAutomaticRifleGun_Mag_30rd" />
+    <Entry Class="T4Ammo" BlueprintSubtypeId="POElitePistolMagazine" />
 
     <!--Power-->
 
@@ -452,6 +499,7 @@
     <Entry Class="AssemblerComponents" BlueprintSubtypeId="Capacitor" />
 	
     <Entry Class="NanoAssemblerComponents" BlueprintSubtypeId="ElectronMatrix" />
+
 	
   </BlueprintClassEntries>
 </Definitions>
