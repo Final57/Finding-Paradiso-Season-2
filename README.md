@@ -6,13 +6,13 @@ A Space Engineers Mod and ModAdjusted Files
 
 ### Modadjuster Compatibility
 
-- [ ] Write Modadjuster compat for Ship Core Framework
+- [x] Write Modadjuster compat for Ship Core Framework
 - [x] Write Modadjuster compat for Planets and real gas giants
 - - [x] Write OreRemapping for Satreus
 - - [x] Write OreRemapping for Kor
 - - [x] Write OreRemapping for Agni
 - - [x] Write OreRemapping for Tellus
-- [ ] Write Modadjuster compat to replace industrial overhaul compat mods
+- [x] Write Modadjuster compat to replace industrial overhaul compat mods
 - - [x] Write Modadjuster compat for Better Stone & Industrial Overhaul
 - - [x] Write Modadjuster compat for Paint Mod (Replaces <https://steamcommunity.com/workshop/filedetails/?id=2614870437>)
 - - [x] Write Modadjuster compat for Rotary Airlock (Replaces <https://steamcommunity.com/workshop/filedetails/?id=2937319543>)
@@ -29,7 +29,7 @@ A Space Engineers Mod and ModAdjusted Files
 - [x] Write Modadjuster compat for AQD Airlocks
 - [x] Write Modadjuster compat for OmniArc Tools
 - [x] Write Modadjuster compat for Consolidation Propulsion
-- [ ] Write Modasjuster compat for Railway Builder
+- [ ] Write Modasjuster compat for Maglev Rails
 - [ ] Write Modadjuster compat for Mothership blocks
 - [ ] Write modadjuster compat for AWE
 - - [x] Write Modadjust compat for AWE Components
