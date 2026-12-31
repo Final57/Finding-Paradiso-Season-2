@@ -1,0 +1,174 @@
+<?xml version="1.0" ?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <CategoryClasses>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId>GridCores</SubtypeId>
+        </Id>
+        <DisplayName>Grid Cores</DisplayName>
+        <Name>Section2_Position2_GridCores</Name>
+            <ItemIds>
+                <string>Beacon/LG_General_Core</string>
+                <string>Beacon/LG_Scrap_Core</string>
+                <string>Beacon/SG_General_Core</string>
+                <string>Beacon/SG_Scrap_Core</string>
+                <string>Beacon/Light_Fighter_Core</string>
+                <string>Beacon/Light_Bomber_Core</string>
+                <string>Beacon/Light_Transport_Core</string>
+                <string>Beacon/Light_Armored_Core</string>
+                <string>Beacon/Corvette_Core</string>
+                <string>Beacon/Destroyer_Core</string>
+                <string>Beacon/Cruiser_Core</string>
+                <string>Beacon/Battleship_Core</string>
+                <string>Beacon/Carrier_Core</string>
+                <string>Beacon/Light_Utility_Core</string>
+                <string>Beacon/Heavy_Utility_Core</string>
+                <string>Beacon/Drill_Static_Core</string>
+                <string>Beacon/Refinery_Static_Core</string>
+                <string>Beacon/Silo_Static_Core</string>
+                <string>Beacon/Agri_Static_Core</string>
+                <string>Beacon/Processor_Static_Core</string>
+                <string>Beacon/Factory_Static_Core</string>
+                <string>Beacon/Heavy_Emplacement_Static_Core</string>
+                <string>Beacon/Light_Emplacement_Static_Core</string>
+            </ItemIds>
+    </Category>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId>GeneralCores</SubtypeId>
+        </Id>
+        <DisplayName>   General Cores</DisplayName>
+        <Name>Section2_Position3_GeneralCores</Name>
+            <ItemIds>
+                <string>Beacon/LG_General_Core</string>
+                <string>Beacon/LG_Scrap_Core</string>
+                <string>Beacon/SG_General_Core</string>
+                <string>Beacon/SG_Scrap_Core</string>
+            </ItemIds>
+    </Category>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId>LightCores</SubtypeId>
+        </Id>
+        <DisplayName>   Light Cores</DisplayName>
+        <Name>Section2_Position3_LightCores</Name>
+            <ItemIds>
+                <string>Beacon/Light_Fighter_Core</string>
+                <string>Beacon/Light_Bomber_Core</string>
+                <string>Beacon/Light_Transport_Core</string>
+                <string>Beacon/Light_Armored_Core</string>
+            </ItemIds>
+    </Category>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId>HeavyCores</SubtypeId>
+        </Id>
+        <DisplayName>   Heavy Cores</DisplayName>
+        <Name>Section2_Position3_HeavyCores</Name>
+            <ItemIds>
+                <string>Beacon/Corvette_Core</string>
+                <string>Beacon/Destroyer_Core</string>
+                <string>Beacon/Heavy_Transport_Core</string>
+                <string>Beacon/Cruiser_Core</string>
+                <string>Beacon/Battleship_Core</string>
+                <string>Beacon/Carrier_Core</string>
+            </ItemIds>
+    </Category>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId>UtilityCores</SubtypeId>
+        </Id>
+        <DisplayName>   Utility Cores</DisplayName>
+        <Name>Section2_Position3_UtilityCores</Name>
+            <ItemIds>
+                <string>Beacon/Light_Utility_Core</string>
+                <string>Beacon/Heavy_Utility_Core</string>
+            </ItemIds>
+    </Category>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId>StaticCores</SubtypeId>
+        </Id>
+        <DisplayName>   Static Cores</DisplayName>
+        <Name>Section2_Position3_StaticCores</Name>
+            <ItemIds>
+                <string>Beacon/Drill_Static_Core</string>
+                <string>Beacon/Refinery_Static_Core</string>
+                <string>Beacon/Silo_Static_Core</string>
+                <string>Beacon/Agri_Static_Core</string>
+                <string>Beacon/Processor_Static_Core</string>
+                <string>Beacon/Factory_Static_Core</string>
+                <string>Beacon/Heavy_Emplacement_Static_Core</string>
+                <string>Beacon/Light_Emplacement_Static_Core</string>            
+            </ItemIds>
+    </Category>
+        <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId>UpgradeModules</SubtypeId>
+        </Id>
+        <DisplayName>   Upgrade Modules</DisplayName>
+        <Name>Section2_Position3_UpgradeModules</Name>
+            <ItemIds>
+                <string>UpgradeModule/LG_Ship_Core_Module_Bastion</string>
+                <string>UpgradeModule/LG_Ship_Core_Module_Mobility</string>
+                <string>UpgradeModule/SG_Ship_Core_Module_Bastion</string>
+                <string>UpgradeModule/SG_Ship_Core_Module_Mobility</string>
+            </ItemIds>
+    </Category>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId/>
+        </Id>
+        <DisplayName>DisplayName_Category_LargeBlocks</DisplayName>
+        <Name>LargeBlocks</Name>
+            <ItemIds>
+                <string>Beacon/LG_General_Core</string>
+                <string>Beacon/LG_Scrap_Core</string>
+                <string>UpgradeModule/LG_Ship_Core_Module_Bastion</string>
+                <string>UpgradeModule/LG_Ship_Core_Module_Mobility</string>
+                <string>Beacon/Heavy_Utility_Core</string>
+                <string>Beacon/Refinery_Static_Core</string>
+                <string>Beacon/Silo_Static_Core</string>
+                <string>Beacon/Agri_Static_Core</string>
+                <string>Beacon/Processor_Static_Core</string>
+                <string>Beacon/Factory_Static_Core</string>
+                <string>Beacon/Heavy_Emplacement_Static_Core</string>
+                <string>Beacon/Light_Emplacement_Static_Core</string>
+                <string>Beacon/Corvette_Core</string>
+                <string>Beacon/Destroyer_Core</string>
+                <string>Beacon/Heavy_Transport_Core</string>
+                <string>Beacon/Cruiser_Core</string>
+                <string>Beacon/Battleship_Core</string>
+                <string>Beacon/Carrier_Core</string>
+            </ItemIds>
+    </Category>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+        <Id>
+            <TypeId>GuiBlockCategoryDefinition</TypeId>
+            <SubtypeId/>
+        </Id>
+        <DisplayName>DisplayName_Category_SmallBlocks</DisplayName>
+        <Name>SmallBlocks</Name>
+            <ItemIds>
+                <string>Beacon/SG_General_Core</string>
+                <string>Beacon/SG_Scrap_Core</string>
+                <string>Beacon/Light_Fighter_Core</string>
+                <string>Beacon/Light_Bomber_Core</string>
+                <string>Beacon/Light_Transport_Core</string>
+                <string>UpgradeModule/SG_Ship_Core_Module_Bastion</string>
+                <string>UpgradeModule/SG_Ship_Core_Module_Mobility</string>
+                <string>Beacon/Light_Utility_Core</string>
+                <string>Beacon/Light_Transport_Core</string>
+                <string>Beacon/Light_Armored_Core</string>
+            </ItemIds>
+    </Category>
+  </CategoryClasses>
+</Definitions>

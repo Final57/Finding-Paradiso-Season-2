@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ShipCore xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SubtypeId>Unregistered_Core</SubtypeId>
+  <UniqueName>Unregistered Unspecified Class</UniqueName>
+  <MobilityType>Both</MobilityType>
+  <SmallGrid>true</SmallGrid>
+  <MaxBlocks>-1</MaxBlocks>
+  <MaxMass>-1</MaxMass>
+  <MaxPCU>-1</MaxPCU>
+  <MaxPerFaction>-1</MaxPerFaction>
+  <MaxPerPlayer>-1</MaxPerPlayer>
+  <MinBlocks>-1</MinBlocks>
+  <MinPlayers>-1</MinPlayers>
+  <Modifiers>
+    <AssemblerSpeed>0.25</AssemblerSpeed>
+    <DrillHarvestMultiplier>0.25</DrillHarvestMultiplier>
+    <GyroEfficiency>1</GyroEfficiency>
+    <GyroForce>1</GyroForce>
+    <PowerProducersOutput>0.5</PowerProducersOutput>
+    <RefineEfficiency>0.25</RefineEfficiency>
+    <RefineSpeed>0.25</RefineSpeed>
+    <ThrusterEfficiency>1</ThrusterEfficiency>
+    <ThrusterForce>1</ThrusterForce>
+  </Modifiers>
+  <SpeedBoostEnabled>false</SpeedBoostEnabled>
+  <SpeedLimitType>Friction</SpeedLimitType>
+  <SpeedModifiers>
+    <MaxSpeed>25</MaxSpeed>
+    <MaxBoost>25</MaxBoost>
+    <BoostDuration>10</BoostDuration>
+    <BoostCoolDown>60</BoostCoolDown>
+    <MinimumFrictionSpeedModifier>0.55</MinimumFrictionSpeedModifier>
+    <MaximumFrictionSpeedModifier>0.9</MaximumFrictionSpeedModifier>
+    <MaximumFrictionDeceleration>0.4</MaximumFrictionDeceleration>
+  </SpeedModifiers>
+  <PassiveDefenseModifiers>
+    <Bullet>1</Bullet>
+    <Energy>1</Energy>
+    <Kinetic>1</Kinetic>
+    <Duration>0</Duration>
+    <Cooldown>0</Cooldown>
+    <Rocket>1</Rocket>
+    <Explosion>1</Explosion>
+    <Environment>1</Environment>
+  </PassiveDefenseModifiers>
+  <EnableActiveDefenseModifiers>false</EnableActiveDefenseModifiers>
+  <ActiveDefenseModifiers>
+    <Bullet>1</Bullet>
+    <Energy>1</Energy>
+    <Kinetic>1</Kinetic>
+    <Duration>0</Duration>
+    <Cooldown>0</Cooldown>
+    <Rocket>1</Rocket>
+    <Explosion>1</Explosion>
+    <Environment>1</Environment>
+  </ActiveDefenseModifiers>
+  <EnableReloadModifier>false</EnableReloadModifier>
+  <ReloadModifier>1</ReloadModifier>
+  <BlockLimits>
+    <Name>Utility</Name>
+    <BlockGroups>Survival Kit</BlockGroups>
+    <MaxCount>0</MaxCount>
+    <PunishByNoFlyZone>true</PunishByNoFlyZone>
+    <PunishmentType>ShutOff</PunishmentType>
+  </BlockLimits>
+</ShipCore>
